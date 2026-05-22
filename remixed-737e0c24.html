@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Princeton Convention Centre – Wedding & Event Venue in LB Nagar, East Hyderabad</title>
+<meta name="description" content="Princeton Convention Centre, LB Nagar. Three halls hosting 200 to 1,200 guests. Weddings, receptions, conferences, exhibitions. Beside Indoor Stadium, Saroor Nagar."/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --wine:#A4345D;
+  --wine-dark:#8A2A4D;
+  --sand:#D6C3A5;
+  --sand-pale:#F8F5F0;
+  --sand-light:#EDE7DE;
+  --black:#0A0A0A;
+  --off-black:#111111;
+  --white:#FFFFFF;
+  --grey:#F2EEE9;
+  --text:#1A1A1A;
+  --text-mid:#4A4440;
+  --text-light:#8A827A;
+  --rule:rgba(214,195,165,.3);
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--white);color:var(--text);line-height:1.7;overflow-x:hidden}
+
+/* ── HEADER ── */
+header{
+  background:var(--black);
+  padding:1.4rem 5vw;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:200;
+  border-bottom:1px solid rgba(214,195,165,.12);
+}
+.logo-wrap{display:flex;align-items:center;gap:.85rem}
+.logo-mark{width:30px;height:38px;flex-shrink:0}
+.logo-text-block{display:flex;flex-direction:column}
+.logo-name{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--sand);letter-spacing:.12em;text-transform:uppercase;line-height:1}
+.logo-rule{height:1px;background:rgba(214,195,165,.35);margin:.18rem 0}
+.logo-sub{font-size:.5rem;letter-spacing:.32em;text-transform:uppercase;color:rgba(214,195,165,.55)}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a{color:rgba(255,255,255,.45);font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--sand)}
+.header-btns{display:flex;gap:.7rem;align-items:center}
+.btn-header{background:transparent;color:var(--sand);border:1px solid rgba(214,195,165,.4);padding:.55rem 1.4rem;font-family:var(--sans);font-size:.65rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:all .25s}
+.btn-header:hover{background:var(--sand);color:var(--black)}
+.btn-contact-us{background:var(--wine);color:var(--white);border:1px solid var(--wine);padding:.55rem 1.4rem;font-family:var(--sans);font-size:.65rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:all .25s}
+.btn-contact-us:hover{background:var(--wine-dark)}
+
+/* ── HERO ── */
+.hero{min-height:90vh;display:grid;grid-template-columns:1.1fr 1fr;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-image:url('https://www.princetonconvention.com/bg/home-banner1.jpg');background-size:cover;background-position:center;z-index:0}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(5,5,5,.9) 0%,rgba(5,5,5,.75) 50%,rgba(5,5,5,.55) 100%)}
+.hero-left{padding:6rem 3rem 6rem 5vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.eyebrow{font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sand);margin-bottom:1.4rem;display:flex;align-items:center;gap:.9rem;opacity:.75}
+.eyebrow-line{width:24px;height:1px;background:var(--sand);opacity:.5;flex-shrink:0}
+.hero h1{font-family:var(--serif);font-size:clamp(2.2rem,3.8vw,3.5rem);font-weight:400;color:var(--white);line-height:1.18;margin-bottom:1rem}
+.hero h1 em{font-style:italic;color:var(--sand)}
+.hero-sub{font-size:.82rem;color:rgba(255,255,255,.4);margin-bottom:.6rem;line-height:1.5;letter-spacing:.02em}
+.hero-location{font-size:.75rem;color:rgba(255,255,255,.3);margin-bottom:2.8rem;line-height:1.9;padding-left:1rem;border-left:1px solid rgba(214,195,165,.2);font-style:italic}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap}
+.btn-wine{background:var(--wine);color:var(--white);padding:.75rem 2rem;font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:background .25s,transform .2s;display:inline-block}
+.btn-wine:hover{background:var(--wine-dark);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:rgba(255,255,255,.5);padding:.75rem 2rem;font-family:var(--sans);font-size:.68rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(255,255,255,.15);transition:border-color .25s,color .25s;display:inline-block}
+.btn-outline:hover{border-color:var(--sand);color:var(--sand)}
+.hero-form-wrap{background:var(--white);display:flex;align-items:center;justify-content:center;padding:4rem 3.5rem;position:relative;z-index:2}
+.hero-form-wrap::before{content:'';position:absolute;left:0;top:15%;bottom:15%;width:1px;background:linear-gradient(to bottom,transparent,rgba(214,195,165,.5),transparent)}
+.form-box{width:100%;max-width:380px}
+.form-heading{font-family:var(--serif);font-size:1.5rem;font-weight:500;color:var(--black);margin-bottom:.3rem}
+.form-sub{font-size:.73rem;color:var(--text-light);margin-bottom:1.7rem;font-style:italic}
+.form-group{margin-bottom:.8rem}
+.form-group label{display:block;font-size:.58rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--text-light);margin-bottom:.28rem}
+.form-group input,.form-group select{width:100%;background:var(--grey);border:none;border-bottom:1.5px solid var(--sand-light);padding:.72rem .9rem;font-family:var(--sans);font-size:.82rem;color:var(--text);outline:none;appearance:none;border-radius:0;transition:border-color .2s}
+.form-group input:focus,.form-group select:focus{border-bottom-color:var(--wine)}
+.form-group select{cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238A827A' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;background-color:var(--grey)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.form-note{font-size:.62rem;color:rgba(138,130,122,.6);margin-bottom:.9rem;font-style:italic}
+.btn-submit-box{width:100%;background:var(--wine);color:var(--white);padding:.9rem;font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;border:none;cursor:pointer;transition:background .25s}
+.btn-submit-box:hover{background:var(--wine-dark)}
+.btn-submit-box.sent{background:#2E6B42}
+.form-direct{text-align:center;font-size:.7rem;color:var(--text-light);margin-top:.9rem}
+.form-direct a{color:var(--wine);font-weight:600;text-decoration:none}
+.divider-or{display:flex;align-items:center;gap:.8rem;margin:.85rem 0 .75rem;font-size:.6rem;color:var(--text-light);letter-spacing:.12em;text-transform:uppercase}
+.divider-or::before,.divider-or::after{content:'';flex:1;height:1px;background:var(--sand-light)}
+.btn-wa{width:100%;display:flex;align-items:center;justify-content:center;gap:.65rem;background:var(--black);color:rgba(255,255,255,.75);padding:.8rem;font-family:var(--sans);font-size:.65rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .25s;border:1px solid rgba(255,255,255,.08)}
+.btn-wa:hover{background:#1a1a1a}
+.success-msg{display:none;background:rgba(46,107,66,.07);border:1px solid rgba(46,107,66,.2);color:#2E6B42;padding:.85rem;font-size:.75rem;text-align:center;margin-top:.85rem}
+
+/* ── STATS ── */
+.stats-strip{background:var(--black);display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--wine)}
+.stat-item{padding:2rem 1.5rem;text-align:center;border-right:1px solid rgba(255,255,255,.04)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:var(--serif);font-size:2rem;font-weight:400;color:var(--sand);line-height:1;margin-bottom:.35rem}
+.stat-label{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.3)}
+.stats-row2{background:var(--off-black);display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid rgba(255,255,255,.04)}
+.stat2-item{padding:1.4rem 1.5rem;text-align:center;border-right:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;gap:.7rem}
+.stat2-item:last-child{border-right:none}
+.stat2-item span{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(214,195,165,.65);font-weight:500}
+
+/* ── SECTIONS ── */
+section{padding:5.5rem 5vw}
+.sec-eyebrow{font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--wine);margin-bottom:.75rem;display:flex;align-items:center;gap:.8rem}
+.sec-eyebrow-line{width:18px;height:1px;background:var(--wine);flex-shrink:0}
+.sec-title{font-family:var(--serif);font-size:clamp(1.7rem,2.6vw,2.3rem);font-weight:400;color:var(--black);line-height:1.22;margin-bottom:1rem}
+.sec-body{font-size:.85rem;color:var(--text-light);max-width:560px;line-height:1.9;font-style:italic}
+
+/* ── ABOUT ── */
+.about-section{background:var(--white)}
+.pillars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--sand-light);border:1px solid var(--sand-light);margin-top:3rem}
+.pillar{background:var(--white);padding:2.5rem 1.8rem;transition:background .25s;position:relative;overflow:hidden}
+.pillar::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--wine);transition:width .35s}
+.pillar:hover::after{width:100%}
+.pillar:hover{background:var(--sand-pale)}
+.pillar-icon{margin-bottom:1rem}
+.pillar-title{font-family:var(--serif);font-size:.98rem;font-weight:500;color:var(--black);margin-bottom:.4rem}
+.pillar-desc{font-size:.75rem;color:var(--text-light);line-height:1.75}
+
+/* ── GALLERY ── */
+.gallery-section{background:var(--grey);padding:5.5rem 5vw}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:240px 240px;gap:6px;margin-top:2.5rem}
+.gallery-item{overflow:hidden;position:relative;background:var(--sand-light)}
+.gallery-item.tall{grid-row:span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;display:block}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-placeholder{width:100%;height:100%;background:var(--sand-light);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.6rem;color:var(--text-light)}
+.gallery-placeholder svg{opacity:.35}
+.gallery-placeholder span{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;opacity:.5}
+
+/* ── HALLS ── */
+.halls-section{background:var(--sand-pale)}
+.halls-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.hall-card{background:var(--white);border:1px solid var(--sand-light);position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.hall-card:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(0,0,0,.07)}
+.hall-card-top{background:var(--black);padding:2rem 2rem 1.6rem;position:relative;border-bottom:2px solid var(--wine)}
+.hall-num{font-family:var(--serif);font-size:3.5rem;font-weight:400;color:rgba(255,255,255,.05);line-height:1;position:absolute;top:.8rem;right:1.4rem}
+.hall-badge{display:inline-block;background:rgba(214,195,165,.08);border:1px solid rgba(214,195,165,.18);color:rgba(214,195,165,.7);font-size:.55rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:.25rem .65rem;margin-bottom:.9rem}
+.hall-name{font-family:var(--serif);font-size:1.8rem;font-weight:400;color:var(--white);letter-spacing:.05em;line-height:1;margin-bottom:.3rem}
+.hall-type{font-size:.58rem;color:rgba(255,255,255,.28);letter-spacing:.16em;text-transform:uppercase}
+.hall-body{padding:1.8rem 2rem 2rem}
+.hall-desc{font-size:.8rem;color:var(--text-mid);line-height:1.85;margin-bottom:1.3rem;font-style:italic}
+.hall-features{list-style:none;margin-bottom:1.6rem;display:flex;flex-direction:column;gap:.55rem}
+.hall-features li{display:flex;align-items:center;gap:.7rem;font-size:.74rem;color:var(--text-light)}
+.feature-dot{width:3px;height:3px;background:var(--wine);border-radius:50%;flex-shrink:0}
+.hall-btn{display:inline-flex;align-items:center;gap:.5rem;color:var(--wine);background:transparent;border:1px solid rgba(164,52,93,.25);padding:.6rem 1.3rem;font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.hall-btn:hover{background:var(--wine);color:var(--white);border-color:var(--wine)}
+
+/* ── SERVICES ── */
+.services-section{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--sand-light);border:1px solid var(--sand-light);margin-top:2.5rem}
+.svc-item{background:var(--white);padding:1.8rem 1.6rem;display:flex;align-items:flex-start;gap:.9rem;transition:background .2s;position:relative;overflow:hidden}
+.svc-item::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1.5px;background:var(--wine);transition:width .3s}
+.svc-item:hover::after{width:100%}
+.svc-item:hover{background:var(--sand-pale)}
+.svc-icon{flex-shrink:0;margin-top:.12rem}
+.svc-text{font-size:.79rem;color:var(--text-mid);line-height:1.75}
+
+/* ── LOCATION ── */
+.location-section{background:var(--grey)}
+.location-inner{margin-top:3rem;max-width:720px}
+.location-blocks{display:flex;flex-direction:column;gap:2rem}
+.loc-label{font-size:.57rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--wine);margin-bottom:.45rem;display:flex;align-items:center;gap:.55rem}
+.loc-label-line{width:12px;height:1px;background:var(--wine);flex-shrink:0}
+.loc-val{font-size:.86rem;color:var(--text-mid);line-height:1.8}
+.loc-val a{color:var(--wine);text-decoration:none;font-weight:600}
+.loc-val a:hover{color:var(--wine-dark)}
+.catchment-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.tag{background:var(--white);border:1px solid var(--sand-light);font-size:.62rem;letter-spacing:.06em;padding:.25rem .65rem;color:var(--text-light)}
+
+/* ── FORM SECTION ── */
+.form-section{background:var(--black);padding:5.5rem 5vw;display:flex;align-items:flex-start;gap:6rem}
+.form-section-left{flex:1;max-width:460px}
+.form-section-left .sec-title{color:var(--white)}
+.form-section-left .sec-eyebrow{color:var(--sand)}
+.form-section-left .sec-eyebrow-line{background:var(--sand)}
+.form-section-left .sec-body{color:rgba(255,255,255,.3);margin-top:.5rem}
+.bcontact{margin-top:2.8rem;display:flex;flex-direction:column;gap:1.5rem}
+.bcon-row{display:flex;align-items:flex-start;gap:.9rem}
+.bcon-label{display:block;font-size:.55rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);margin-bottom:.15rem;opacity:.7}
+.bcon-val{font-size:.82rem;color:rgba(255,255,255,.45)}
+.bcon-val a{color:rgba(255,255,255,.45);text-decoration:none}
+.bcon-val a:hover{color:var(--sand)}
+.form-section-right{flex:1;max-width:440px}
+.form-section-right .form-heading{color:var(--white)}
+.form-section-right .form-sub{color:rgba(255,255,255,.35)}
+.form-section-right .form-group label{color:rgba(255,255,255,.4)}
+.form-section-right .form-group input,
+.form-section-right .form-group select{background:rgba(255,255,255,.05);border-bottom-color:rgba(255,255,255,.15);color:var(--white)}
+.form-section-right .form-group input::placeholder{color:rgba(255,255,255,.2)}
+.form-section-right .form-group select{background-color:rgba(255,255,255,.05)}
+.form-section-right .form-note{color:rgba(255,255,255,.2)}
+.form-section-right .btn-submit-box{background:var(--wine)}
+.form-section-right .btn-submit-box:hover{background:var(--wine-dark)}
+.form-section-right .form-direct{color:rgba(255,255,255,.3)}
+.form-section-right .form-direct a{color:var(--sand)}
+.form-section-right .divider-or{color:rgba(255,255,255,.25)}
+.form-section-right .divider-or::before,
+.form-section-right .divider-or::after{background:rgba(255,255,255,.1)}
+
+/* ── FOOTER ── */
+footer{background:var(--off-black);border-top:2px solid var(--wine)}
+.footer-inner{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:3rem;
+  padding:3rem 5vw;
+  flex-wrap:wrap;
+}
+.footer-brand{flex:1;min-width:220px;max-width:320px}
+.footer-brand .logo-name{color:var(--sand)}
+.footer-brand .logo-rule{background:rgba(214,195,165,.25)}
+.footer-brand .logo-sub{color:rgba(214,195,165,.35)}
+.footer-desc{font-size:.76rem;color:rgba(255,255,255,.28);line-height:1.85;margin-top:.8rem;font-style:italic}
+.footer-col{flex:0 0 auto}
+.footer-col h4{font-size:.57rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);opacity:.7;margin-bottom:1rem;padding-bottom:.55rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+.footer-col ul li{display:flex;align-items:flex-start;gap:.6rem}
+.footer-col ul li a{font-size:.78rem;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s;line-height:1.5}
+.footer-col ul li a:hover{color:var(--sand)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.05);padding:1.2rem 5vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem}
+.footer-seo{font-size:.62rem;color:rgba(255,255,255,.18);line-height:1.75;max-width:680px;font-style:italic}
+.footer-copy{font-size:.62rem;color:rgba(255,255,255,.2);white-space:nowrap}
+
+/* ── FLOAT WA ── */
+.float-wa-wrap{position:fixed;bottom:1.6rem;right:1.6rem;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+.wa-tip{background:var(--white);color:var(--text);font-size:.68rem;padding:.42rem .85rem;box-shadow:0 4px 20px rgba(0,0,0,.1);white-space:nowrap;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s;pointer-events:none;font-weight:600;border:1px solid var(--sand-light)}
+.float-wa-wrap:hover .wa-tip{opacity:1;transform:translateY(0)}
+.float-wa{width:50px;height:50px;background:var(--black);border:1px solid rgba(255,255,255,.12);border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:transform .25s,background .2s;animation:waPulse 4s infinite}
+.float-wa:hover{transform:scale(1.08);animation:none;background:#1a1a1a}
+@keyframes waPulse{0%,100%{box-shadow:0 0 0 0 rgba(164,52,93,.3)}50%{box-shadow:0 0 0 8px rgba(164,52,93,0)}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .pillars-grid{grid-template-columns:repeat(2,1fr)}
+  .halls-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:200px 200px 200px}
+  .gallery-item.tall{grid-row:span 1}
+  .form-section{flex-direction:column;gap:3rem}
+  .form-section-left,.form-section-right{max-width:100%}
+  .footer-inner{gap:2rem}
+}
+@media(max-width:768px){
+  header{padding:1rem 4vw}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-left{padding:3.5rem 5vw 2rem}
+  .hero-form-wrap{padding:2.5rem 5vw 3rem;min-height:auto}
+  .hero-form-wrap::before{display:none}
+  .form-row{grid-template-columns:1fr}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+  .stats-row2{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:1fr;grid-template-rows:unset}
+  .gallery-item{height:220px}
+  .gallery-item.tall{grid-row:span 1}
+  .pillars-grid{grid-template-columns:1fr 1fr}
+  .halls-grid{grid-template-columns:1fr}
+  .services-grid{grid-template-columns:1fr}
+  .form-section{padding:3.5rem 5vw}
+  .footer-inner{flex-direction:column;gap:2.5rem}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .hero h1{font-size:2.1rem}
+}
+@media(max-width:480px){
+  .pillars-grid{grid-template-columns:1fr}
+  .stat-num{font-size:1.6rem}
+  section{padding:4rem 5vw}
+  .header-btns .btn-header{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-wrap">
+    <svg class="logo-mark" viewBox="0 0 30 38" fill="none">
+      <path d="M15 1 L10.5 6.5 L15 12 L19.5 6.5 Z" fill="#D6C3A5"/>
+      <path d="M10.5 6.5 L3 14 L10 22 L15 12 Z" fill="#D6C3A5" opacity=".75"/>
+      <path d="M19.5 6.5 L27 14 L20 22 L15 12 Z" fill="#D6C3A5" opacity=".75"/>
+      <line x1="15" y1="22" x2="15" y2="34" stroke="#D6C3A5" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M15 34 L12.5 36.5 L15 37.5 L17.5 36.5 Z" fill="#D6C3A5" opacity=".6"/>
+    </svg>
+    <div class="logo-text-block">
+      <div class="logo-name">Princeton</div>
+      <div class="logo-rule"></div>
+      <div class="logo-sub">Convention Centre</div>
+    </div>
+  </div>
+  <nav class="nav-links">
+    <a href="#" onclick="return goTo('halls')">Our Halls</a>
+    <a href="#" onclick="return goTo('services')">Services</a>
+    <a href="#" onclick="return goTo('location')">Location</a>
+  </nav>
+  <div class="header-btns">
+    <a href="#" onclick="return goTo('formSection')" class="btn-header">Check Availability</a>
+    <a href="#" onclick="return goTo('formSection')" class="btn-contact-us">Contact Us</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="enquire">
+  <div class="hero-bg"></div>
+  <div class="hero-left">
+    <div class="eyebrow"><span class="eyebrow-line"></span>LB Nagar · East Hyderabad</div>
+    <h1>East Hyderabad's<br><em>Grand</em> Convention<br>Centre</h1>
+    <div class="hero-sub">Three halls. 200 to 1,200 guests. LB Nagar, Saroor Nagar.</div>
+    <div class="hero-location">
+      Serving Dilsukhnagar, Malakpet, Uppal, Vanasthalipuram,<br>
+      Nagole, Karmanghat and Vijayapuri.<br>
+      Direct access via Vijayawada Highway and Outer Ring Road.
+    </div>
+    <div class="hero-actions">
+      <a href="#" onclick="return goTo('formSection')" class="btn-wine">Check Availability</a>
+      <a href="#" onclick="return goTo('halls')" class="btn-outline">Explore Our Halls</a>
+    </div>
+  </div>
+  <div class="hero-form-wrap">
+    <div class="form-box">
+      <h2 class="form-heading">Reserve Your Date</h2>
+      <p class="form-sub">Our team will call you back within 2 hours.</p>
+      <form id="heroForm" onsubmit="submitForm(event,'hero')">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="hf_name">Full Name</label>
+            <input type="text" id="hf_name" placeholder="Your name" required/>
+          </div>
+          <div class="form-group">
+            <label for="hf_phone">Phone Number</label>
+            <input type="tel" id="hf_phone" placeholder="+91 XXXXX XXXXX" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="hf_event">Event Type</label>
+          <select id="hf_event" required>
+            <option value="">Select event type</option>
+            <option>Wedding</option><option>Reception</option><option>Engagement</option>
+            <option>Sangeet</option><option>Birthday</option><option>Conference</option>
+            <option>Exhibition</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="hf_pax">Guest Count</label>
+            <select id="hf_pax" required>
+              <option value="">Select range</option>
+              <option>200 to 400</option><option>500 to 800</option><option>800 to 1,200</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="hf_date">Event Date</label>
+            <input type="date" id="hf_date" required/>
+          </div>
+        </div>
+        <p class="form-note">Your details are held in strict confidence.</p>
+        <button type="submit" class="btn-submit-box" id="heroBtn">Get a Callback</button>
+        <div class="success-msg" id="heroSuccess">Submitted. We will call you within 2 hours.</div>
+      </form>
+      <p class="form-direct">Or call — <a href="tel:+91114394530">+91114394530</a></p>
+      <div class="divider-or">or</div>
+      <a class="btn-wa" href="https://wa.me/919949736693?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20hosting%20an%20event%20at%20Princeton%20Convention%20Centre." target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Enquiry
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Independent Halls</div></div>
+  <div class="stat-item"><div class="stat-num">1,200</div><div class="stat-label">Maximum Guests</div></div>
+  <div class="stat-item"><div class="stat-num">300+</div><div class="stat-label">Car Parking Spaces</div></div>
+  <div class="stat-item"><div class="stat-num">45 Min</div><div class="stat-label">From RGIA Airport</div></div>
+</div>
+<div class="stats-row2">
+  <div class="stat2-item">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D6C3A5" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>
+    <span>Between Two Metro Stations</span>
+  </div>
+  <div class="stat2-item">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D6C3A5" stroke-width="1.6"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    <span>2 Exclusive Green Rooms</span>
+  </div>
+  <div class="stat2-item">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D6C3A5" stroke-width="1.6"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+    <span>ORR and Vijayawada Highway Access</span>
+  </div>
+  <div class="stat2-item">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D6C3A5" stroke-width="1.6"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+    <span>In-House Catering on Request</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-section">
+  <div class="sec-eyebrow"><span class="sec-eyebrow-line"></span>About Princeton</div>
+  <div class="sec-title">One Address. Every Celebration.</div>
+  <div class="pillars-grid">
+    <div class="pillar">
+      <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+      <div class="pillar-title">Three Versatile Halls</div>
+      <div class="pillar-desc">Scale from 200 to 1,200 guests across Ruby, Muktha and Kohinoor — independently or as one floor.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+      <div class="pillar-title">Prime East Hyderabad Location</div>
+      <div class="pillar-desc">Between two metro stations, off the ORR and Vijayawada Highway. Guests arrive on time, every time.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+      <div class="pillar-title">300+ Car Parking</div>
+      <div class="pillar-desc">Organised on-site parking for all guests with valet service available on request.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+      <div class="pillar-title">In-House Catering</div>
+      <div class="pillar-desc">Multi-cuisine menus by Celebrity Hospitality — vegetarian, non-vegetarian and custom menus available.</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="sec-eyebrow"><span class="sec-eyebrow-line"></span>The Venue</div>
+  <div class="sec-title">A Glimpse Inside Princeton</div>
+  <div class="gallery-grid">
+    <div class="gallery-item tall">
+      <img src="https://www.princetonconvention.com/images/gallery/img1.jpg" alt="Princeton Convention Centre Hall" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="gallery-placeholder" style="display:none;height:100%"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Venue Photo</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://www.princetonconvention.com/images/gallery/img2.jpg" alt="Princeton Convention Centre" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="gallery-placeholder" style="display:none;height:100%"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Venue Photo</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://www.princetonconvention.com/images/gallery/img3.jpg" alt="Princeton Convention Centre" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="gallery-placeholder" style="display:none;height:100%"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Venue Photo</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://www.princetonconvention.com/images/gallery/img4.jpg" alt="Princeton Convention Centre" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="gallery-placeholder" style="display:none;height:100%"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Venue Photo</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://www.princetonconvention.com/images/gallery/img5.jpg" alt="Princeton Convention Centre" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="gallery-placeholder" style="display:none;height:100%"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Venue Photo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HALLS -->
+<section class="halls-section" id="halls">
+  <div class="sec-eyebrow"><span class="sec-eyebrow-line"></span>Venue Spaces</div>
+  <div class="sec-title">Choose Your Hall</div>
+  <div class="sec-body">Three halls, each with its own character — bookable independently or combined into a single grand floor.</div>
+  <div class="halls-grid">
+    <div class="hall-card">
+      <div class="hall-card-top">
+        <div class="hall-num">01</div>
+        <div class="hall-badge">200 to 400 Guests</div>
+        <div class="hall-name">Ruby</div>
+        <div class="hall-type">Flagship · Grand Weddings and Corporate Galas</div>
+      </div>
+      <div class="hall-body">
+        <div class="hall-desc">High ceilings with crystal chandeliers set the tone before a single decoration goes up. Ruby comes with a built-in dance floor and stage setup, the natural choice for weddings, receptions and corporate galas that need presence without extra effort.</div>
+        <ul class="hall-features">
+          <li><span class="feature-dot"></span>High ceilings with crystal chandeliers</li>
+          <li><span class="feature-dot"></span>Built-in dance floor</li>
+          <li><span class="feature-dot"></span>Stage setup included</li>
+          <li><span class="feature-dot"></span>Fully air-conditioned</li>
+        </ul>
+        <a href="https://wa.me/919949736693?text=I%20would%20like%20to%20enquire%20about%20the%20Ruby%20Hall." target="_blank" class="hall-btn">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Book Ruby
+        </a>
+      </div>
+    </div>
+    <div class="hall-card">
+      <div class="hall-card-top">
+        <div class="hall-num">02</div>
+        <div class="hall-badge">500 to 800 Guests</div>
+        <div class="hall-name">Muktha</div>
+        <div class="hall-type">Elegant · Intimate Weddings and Corporate Meetings</div>
+      </div>
+      <div class="hall-body">
+        <div class="hall-desc">Muktha combines warmth with function. Natural lighting through the day, a premium sound system, projector screen and a dedicated green room. Whether a close-knit reception, engagement ceremony, product launch or leadership offsite, Muktha delivers.</div>
+        <ul class="hall-features">
+          <li><span class="feature-dot"></span>Natural lighting throughout the day</li>
+          <li><span class="feature-dot"></span>Premium sound system</li>
+          <li><span class="feature-dot"></span>Projector screen included</li>
+          <li><span class="feature-dot"></span>Dedicated private green room</li>
+        </ul>
+        <a href="https://wa.me/919949736693?text=I%20would%20like%20to%20enquire%20about%20Muktha%20Hall." target="_blank" class="hall-btn">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Book Muktha
+        </a>
+      </div>
+    </div>
+    <div class="hall-card">
+      <div class="hall-card-top">
+        <div class="hall-num">03</div>
+        <div class="hall-badge">200 to 1,200 Guests</div>
+        <div class="hall-name">Kohinoor</div>
+        <div class="hall-type">Most Versatile · Exhibitions, Trade Shows and Conferences</div>
+      </div>
+      <div class="hall-body">
+        <div class="hall-desc">Kohinoor is Princeton's most adaptable hall. The modular setup accommodates exhibition booths, trade show floor plans and banquet-style wedding seating for 1,200. A registration desk area and dedicated storage make it the practical choice for large events.</div>
+        <ul class="hall-features">
+          <li><span class="feature-dot"></span>Fully modular layout</li>
+          <li><span class="feature-dot"></span>Exhibition booth arrangements</li>
+          <li><span class="feature-dot"></span>Registration desk area</li>
+          <li><span class="feature-dot"></span>Dedicated storage space</li>
+        </ul>
+        <a href="https://wa.me/919949736693?text=I%20would%20like%20to%20enquire%20about%20Kohinoor%20Hall." target="_blank" class="hall-btn">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Book Kohinoor
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="sec-eyebrow"><span class="sec-eyebrow-line"></span>What Is Included</div>
+  <div class="sec-title">End-to-End, In One Venue</div>
+  <div class="sec-body">Everything your event needs — catering, technology, logistics and vendor access — under one roof, managed by one team.</div>
+  <div class="services-grid">
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      <div class="svc-text">In-house catering — vegetarian and non-vegetarian menus by Celebrity Hospitality</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+      <div class="svc-text">Good Wifi speeds across the entire venue</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <div class="svc-text">Outside decorators permitted — bring your own or use our curated vendor network</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <div class="svc-text">Outside DJ also permitted across all three halls</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      <div class="svc-text">LED screens and premium sound systems throughout all three halls</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      <div class="svc-text">300+ car parking with valet service available on request</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <div class="svc-text">2 private green rooms for bridal parties, keynote speakers or family elders</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      <div class="svc-text">Dedicated event coordination staff on-site for the full duration of your event</div>
+    </div>
+    <div class="svc-item">
+      <svg class="svc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A4345D" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+      <div class="svc-text">Vendor facilitation — photography, floristry, mehendi artists, purohit, choreographers and baarat access</div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FORM SECTION -->
+<div class="form-section" id="formSection">
+  <div class="form-section-left">
+    <div class="sec-eyebrow"><span class="sec-eyebrow-line"></span>Get in Touch</div>
+    <div class="sec-title">Reserve Your Date at Princeton</div>
+    <div class="sec-body">Popular dates book out weeks in advance. Share your details and we will confirm availability within 2 hours.</div>
+    <div class="bcontact">
+      <div class="bcon-row">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.5)" stroke-width="1.5" style="margin-top:.12rem;flex-shrink:0"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <div>
+          <span class="bcon-label">Phone and WhatsApp</span>
+          <div class="bcon-val"><a href="tel:++91114394530">+91114394530</a></div>
+        </div>
+      </div>
+      <div class="bcon-row">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.5)" stroke-width="1.5" style="margin-top:.12rem;flex-shrink:0"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <div>
+          <span class="bcon-label">Email</span>
+          <div class="bcon-val"><a href="mailto:booking.princeton@celebrityhospitality.com">booking.princeton@celebrityhospitality.com</a></div>
+        </div>
+      </div>
+      <div class="bcon-row">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.5)" stroke-width="1.5" style="margin-top:.12rem;flex-shrink:0"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        <div>
+          <span class="bcon-label">Address</span>
+          <div class="bcon-val">Plot No. 1/3, 1/4, Chitra Layout<br>Beside Indoor Stadium, Saroor Nagar<br>LB Nagar, Hyderabad 500035</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="form-section-right">
+    <div class="form-box">
+      <h2 class="form-heading">Reserve Your Date</h2>
+      <p class="form-sub">Your enquiry goes directly to our events team.</p>
+      <form id="bottomForm" onsubmit="submitForm(event,'bottom')">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bf_name">Full Name</label>
+            <input type="text" id="bf_name" placeholder="Your name" required/>
+          </div>
+          <div class="form-group">
+            <label for="bf_phone">Phone Number</label>
+            <input type="tel" id="bf_phone" placeholder="+91 XXXXX XXXXX" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="bf_event">Event Type</label>
+          <select id="bf_event" required>
+            <option value="">Select event type</option>
+            <option>Wedding</option><option>Reception</option><option>Engagement</option>
+            <option>Sangeet</option><option>Birthday</option><option>Conference</option>
+            <option>Exhibition</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bf_pax">Guest Count</label>
+            <select id="bf_pax" required>
+              <option value="">Select range</option>
+              <option>200 to 400</option><option>500 to 800</option><option>800 to 1,200</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bf_date">Event Date</label>
+            <input type="date" id="bf_date"/>
+          </div>
+        </div>
+        <p class="form-note">Your details are held in strict confidence.</p>
+        <button type="submit" class="btn-submit-box" id="bottomBtn">Get a Callback</button>
+        <div class="success-msg" id="bottomSuccess">Submitted. We will call you within 2 hours.</div>
+      </form>
+      <p class="form-direct">Or call — <a href="tel:+91114394530">+91114394530</a></p>
+      <div class="divider-or">or</div>
+      <a class="btn-wa" href="https://wa.me/919949736693?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20hosting%20an%20event%20at%20Princeton%20Convention%20Centre." target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Enquiry
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo-wrap">
+        <svg width="26" height="32" viewBox="0 0 30 38" fill="none">
+          <path d="M15 1 L10.5 6.5 L15 12 L19.5 6.5 Z" fill="#D6C3A5"/>
+          <path d="M10.5 6.5 L3 14 L10 22 L15 12 Z" fill="#D6C3A5" opacity=".65"/>
+          <path d="M19.5 6.5 L27 14 L20 22 L15 12 Z" fill="#D6C3A5" opacity=".65"/>
+          <line x1="15" y1="22" x2="15" y2="34" stroke="#D6C3A5" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M15 34 L12.5 36.5 L15 37.5 L17.5 36.5 Z" fill="#D6C3A5" opacity=".5"/>
+        </svg>
+        <div class="logo-text-block">
+          <div class="logo-name">Princeton</div>
+          <div class="logo-rule"></div>
+          <div class="logo-sub">Convention Centre</div>
+        </div>
+      </div>
+      <div class="footer-desc">East Hyderabad's leading wedding and event venue in LB Nagar, Saroor Nagar. Three halls, 200 to 1,200 guests, fully air-conditioned, 300+ car parking.</div>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.4)" stroke-width="1.5" style="flex-shrink:0;margin-top:.15rem"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:+91114394530">+91114394530</a>
+        </li>
+        <li>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.4)" stroke-width="1.5" style="flex-shrink:0;margin-top:.15rem"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:booking.princeton@celebrityhospitality.com">booking.princeton@celebrityhospitality.com</a>
+        </li>
+        <li>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.4)" stroke-width="1.5" style="flex-shrink:0;margin-top:.15rem"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <a href="https://maps.google.com/?q=Princeton+Convention+Centre+Hyderabad" target="_blank">Beside Indoor Stadium, Saroor Nagar, LB Nagar, Hyderabad 500035</a>
+        </li>
+        <li>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.4)" stroke-width="1.5" style="flex-shrink:0;margin-top:.15rem"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M5.421 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+          <a href="https://wa.me/919949736693" target="_blank">WhatsApp Enquiry</a>
+        </li>
+        <li>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(214,195,165,.4)" stroke-width="1.5" style="flex-shrink:0;margin-top:.15rem"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+          <a href="https://www.princetonconvention.com" target="_blank">princetonconvention.com</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-seo">Princeton Convention Centre is East Hyderabad's leading wedding and event venue in LB Nagar, Saroor Nagar, Hyderabad, Telangana 500035. Serving weddings, receptions, conferences, exhibitions and celebrations across Dilsukhnagar, Malakpet, Uppal, Vanasthalipuram, Nagole, Karmanghat and surrounding areas.</div>
+    <div class="footer-copy">© 2025 Princeton Convention Centre · Celebrity Hospitality</div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="float-wa-wrap">
+  <div class="wa-tip">Enquire on WhatsApp</div>
+  <a class="float-wa" href="https://wa.me/919949736693?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20hosting%20an%20event%20at%20Princeton%20Convention%20Centre." target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script>
+function goTo(id){
+  var el=document.getElementById(id);
+  if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}
+  return false;
+}
+function submitForm(e,id){
+  e.preventDefault();
+  var isHero=id==='hero';
+  var p=isHero?'hf_':'bf_';
+  var btn=document.getElementById(isHero?'heroBtn':'bottomBtn');
+  var suc=document.getElementById(isHero?'heroSuccess':'bottomSuccess');
+  var name=document.getElementById(p+'name').value;
+  var phone=document.getElementById(p+'phone').value;
+  var evt=document.getElementById(p+'event').value;
+  var pax=document.getElementById(p+'pax').value;
+  var date=document.getElementById(p+'date').value||'Not specified';
+  btn.textContent='Sending…';btn.disabled=true;
+  setTimeout(function(){
+    btn.textContent='Callback Requested';btn.classList.add('sent');
+    suc.style.display='block';
+    var msg=encodeURIComponent('Hello, I have submitted an enquiry via the Princeton Convention Centre website.\n\nName: '+name+'\nPhone: '+phone+'\nEvent: '+evt+'\nGuests: '+pax+'\nDate: '+date+'\n\nPlease get back to me. Thank you.');
+    setTimeout(function(){window.open('https://wa.me/919949736693?text='+msg,'_blank');},900);
+  },1000);
+}
+</script>
+</body>
+</html>
+
+
